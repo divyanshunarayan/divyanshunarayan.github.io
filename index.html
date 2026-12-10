@@ -1,28 +1,586 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Rock | Home</title>
+
+  <title>Divyanshu Narayan | Machine Learning</title>
+  <meta name="description" content="Divyanshu Narayan - Machine Learning, Deep Learning, Computer Vision and Efficient Neural Networks.">
+
   <style>
-    body { font-family: system-ui, sans-serif; max-width: 680px; margin: 3rem auto; padding: 0 1rem; line-height: 1.6; color: #222; }
-    h1 { margin-bottom: 0; }
-    .tagline { color: #666; margin-top: 0.25rem; }
-    a { color: #0a66c2; }
+    :root {
+      --text: #242424;
+      --muted: #707070;
+      --accent: #0969da;
+      --border: #e5e5e5;
+      --background: #ffffff;
+      --surface: #f7f8fa;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      max-width: 850px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem;
+      line-height: 1.7;
+      color: var(--text);
+      background: var(--background);
+    }
+
+    header {
+      margin-bottom: 3rem;
+    }
+
+    h1 {
+      font-size: 2.4rem;
+      margin-bottom: 0;
+      letter-spacing: -1px;
+    }
+
+    h2 {
+      font-size: 1.45rem;
+      margin-top: 3rem;
+      margin-bottom: 1rem;
+      letter-spacing: -0.4px;
+    }
+
+    h3 {
+      font-size: 1.05rem;
+      margin-bottom: 0.25rem;
+    }
+
+    p {
+      margin-top: 0.5rem;
+    }
+
+    .tagline {
+      color: var(--muted);
+      font-size: 1.1rem;
+      margin-top: 0.25rem;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.2rem;
+      padding: 1rem 0;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      margin-top: 1.5rem;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    nav a {
+      color: var(--text);
+      font-size: 0.95rem;
+    }
+
+    .muted {
+      color: var(--muted);
+    }
+
+    .intro {
+      max-width: 720px;
+    }
+
+    .item {
+      margin-bottom: 1.8rem;
+    }
+
+    .item p {
+      margin-top: 0.3rem;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-top: 1rem;
+    }
+
+    .skill {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.35rem 0.75rem;
+      font-size: 0.9rem;
+    }
+
+    .status {
+      color: var(--muted);
+      font-size: 0.82rem;
+      margin-left: 0.4rem;
+    }
+
+    .research-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem 1.2rem;
+      margin-bottom: 1rem;
+    }
+
+    .research-card h3 {
+      margin-top: 0;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      margin-top: 4rem;
+      padding-top: 1.5rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 2rem 1.1rem;
+      }
+
+      h1 {
+        font-size: 2rem;
+      }
+
+      nav {
+        gap: 0.8rem;
+      }
+    }
   </style>
 </head>
+
 <body>
-  <h1>Hi, I'm Divyanshu Narayan</h1>
-  <p class="tagline">A Machnine Learning Enthusiast</p>
 
-  <h2>About me</h2>
-  <p>Did my Graduation from Netaji Subhas University of Technology in Electronics and Communication Engineering specialized in AIML</p>
+  <!-- INTRODUCTION -->
 
-  <h2>Projects</h2>
-  <ul>
-    <li><a href="#">Project one</a> - short description</li>
-    <li><a href="#">Project two</a> - short description</li>
-  </ul>
+  <header>
+    <h1>Hi, I'm Divyanshu Narayan.</h1>
+    <p class="tagline">
+      Machine Learning Engineer | Deep Learning | Computer Vision
+    </p>
+
+    <p class="intro">
+      An Electronics and Communication Engineering graduate specializing
+      in Artificial Intelligence and Machine Learning. Interested in
+      understanding, implementing, and exploring modern neural network
+      architectures, with a particular interest in deep learning and
+      efficient sequence modeling.
+    </p>
+
+    <nav>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#research">Research Interests</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+
+  <!-- ABOUT -->
+
+  <section id="about">
+    <h2>About Me</h2>
+
+    <p>
+      I graduated from Netaji Subhas University of Technology (NSUT),
+      Delhi, with a B.Tech in Electronics and Communication Engineering,
+      specializing in Artificial Intelligence and Machine Learning.
+    </p>
+
+    <p>
+      My learning journey has taken me through classical machine learning,
+      neural networks, computer vision, convolutional neural networks,
+      recurrent neural networks, LSTMs, and Transformers.
+    </p>
+
+    <p>
+      I enjoy going beyond using pre-built architectures. I am particularly
+      interested in understanding their mathematical foundations,
+      implementing their components, and investigating how architectural
+      modifications affect performance and computational efficiency.
+    </p>
+
+    <p>
+      Currently, I am focusing on deep learning, modern sequence models,
+      computer vision, and research-oriented machine learning projects.
+    </p>
+  </section>
+
+
+  <!-- EDUCATION -->
+
+  <section id="education">
+    <h2>Education</h2>
+
+    <div class="item">
+      <h3>Netaji Subhas University of Technology (NSUT)</h3>
+      <p class="meta">B.Tech | Electronics and Communication Engineering</p>
+      <p>
+        Specialization: Artificial Intelligence and Machine Learning
+        <br>
+        Graduation: 2025
+      </p>
+    </div>
+
+    <div class="item">
+      <h3>Additional Technical Coursework</h3>
+      <p>
+        <strong>CS229 – Machine Learning, Stanford University</strong>
+        <br>
+        Studied machine learning foundations, including supervised learning,
+        optimization, and probabilistic approaches.
+      </p>
+
+      <p>
+        <strong>CS231n – Deep Learning for Computer Vision, Stanford University</strong>
+        <br>
+        Worked through neural networks, CNNs, normalization, ResNets,
+        RNNs, LSTMs, and Transformer-based architectures.
+      </p>
+    </div>
+  </section>
+
+
+  <!-- EXPERIENCE -->
+
+  <section id="experience">
+    <h2>Experience & Training</h2>
+
+    <div class="item">
+      <h3>DRDO – Solid State Physics Laboratory (SSPL)</h3>
+      <p class="meta">Technical Internship | Electronics</p>
+
+      <p>
+        Worked on simulating the characteristics of HgCdTe
+        (Mercury Cadmium Telluride) semiconductor chips using MATLAB,
+        in the context of night-vision applications.
+      </p>
+
+      <p class="meta">
+        Technologies: MATLAB, Semiconductor Device Simulation
+      </p>
+    </div>
+
+    <div class="item">
+      <h3>National Institute of Electronics and Information Technology (NIELIT)</h3>
+      <p class="meta">6-Week Industrial Training | Machine Learning</p>
+
+      <p>
+        Completed industrial training focused on machine learning,
+        gaining exposure to its fundamental concepts and practical
+        implementation.
+      </p>
+    </div>
+  </section>
+
+
+  <!-- SKILLS -->
+
+  <section id="skills">
+    <h2>Technical Skills</h2>
+
+    <h3>Programming & Libraries</h3>
+    <div class="skills">
+      <span class="skill">Python</span>
+      <span class="skill">NumPy</span>
+      <span class="skill">PyTorch</span>
+      <span class="skill">scikit-learn</span>
+      <span class="skill">Pandas</span>
+      <span class="skill">Matplotlib</span>
+      <span class="skill">Seaborn</span>
+      <span class="skill">MATLAB</span>
+    </div>
+
+    <h3>Machine Learning & Deep Learning</h3>
+    <div class="skills">
+      <span class="skill">Classical ML</span>
+      <span class="skill">Neural Networks</span>
+      <span class="skill">Backpropagation</span>
+      <span class="skill">CNNs</span>
+      <span class="skill">ResNets</span>
+      <span class="skill">RNNs</span>
+      <span class="skill">LSTMs</span>
+      <span class="skill">Attention Mechanisms</span>
+      <span class="skill">Transformers</span>
+    </div>
+
+    <h3>Areas of Interest</h3>
+    <div class="skills">
+      <span class="skill">Computer Vision</span>
+      <span class="skill">Sequence Modeling</span>
+      <span class="skill">Efficient Deep Learning</span>
+      <span class="skill">Representation Learning</span>
+      <span class="skill">Anomaly Detection</span>
+      <span class="skill">Large Language Models</span>
+    </div>
+  </section>
+
+
+  <!-- PROJECTS -->
+
+  <section id="projects">
+    <h2>Projects & Technical Implementations</h2>
+
+    <div class="item">
+      <h3>Heart Disease Prediction</h3>
+      <p class="meta">Academic Machine Learning Project</p>
+
+      <p>
+        Developed a machine learning classification project for
+        heart disease prediction, exploring and comparing multiple
+        classification algorithms.
+      </p>
+
+      <p>
+        Implemented models including K-Nearest Neighbors,
+        Decision Trees, Random Forests, Support Vector Machines,
+        Logistic Regression, and Artificial Neural Networks.
+      </p>
+
+      <p class="meta">
+        Python · NumPy · Pandas · scikit-learn · Matplotlib · Seaborn
+      </p>
+
+      <p>
+        <a href="https://github.com/divyanshunarayan" target="_blank">
+          GitHub Profile →
+        </a>
+      </p>
+    </div>
+
+
+    <div class="item">
+      <h3>Neural Networks from Scratch</h3>
+      <p class="meta">Deep Learning Coursework | NumPy</p>
+
+      <p>
+        Implemented neural network components using NumPy,
+        developing an understanding of forward propagation,
+        loss functions, gradients, and backpropagation.
+      </p>
+
+      <p>
+        Worked with softmax classifiers, two-layer neural networks,
+        optimization, and gradient computation.
+      </p>
+
+      <p class="meta">
+        Python · NumPy · Neural Networks · Backpropagation
+      </p>
+    </div>
+
+
+    <div class="item">
+      <h3>Convolutional Neural Networks</h3>
+      <p class="meta">Deep Learning Coursework | CS231n</p>
+
+      <p>
+        Implemented fundamental CNN operations, including
+        convolution and max pooling, with both forward and
+        backward passes.
+      </p>
+
+      <p>
+        Explored batch normalization, layer normalization,
+        dropout, CNN architectures, and residual connections.
+        Also worked with PyTorch implementations of ResNet architectures.
+      </p>
+
+      <p class="meta">
+        Python · NumPy · PyTorch · CNNs · ResNets
+      </p>
+    </div>
+
+
+    <div class="item">
+      <h3>Recurrent Neural Networks & LSTMs</h3>
+      <p class="meta">Deep Learning Coursework | CS231n</p>
+
+      <p>
+        Studied and implemented recurrent neural network
+        architectures, including vanilla RNNs and LSTMs.
+        Explored sequence processing, hidden states,
+        embeddings, and backpropagation through time.
+      </p>
+
+      <p>
+        Worked on image captioning architectures that combine
+        visual feature representations with recurrent language models.
+      </p>
+
+      <p class="meta">
+        Python · NumPy · PyTorch · RNN · LSTM
+      </p>
+    </div>
+
+
+    <div class="item">
+      <h3>Transformer Architectures</h3>
+      <p class="meta">Ongoing Deep Learning Coursework</p>
+
+      <p>
+        Studying Transformer architectures through their
+        fundamental components, including positional encoding,
+        self-attention, multi-head attention, cross-attention,
+        and Transformer decoder layers.
+      </p>
+
+      <p>
+        Exploring the implementation of Transformer-based
+        image captioning models.
+      </p>
+
+      <p class="meta">
+        Python · PyTorch · Attention · Transformers
+      </p>
+    </div>
+
+  </section>
+
+
+  <!-- RESEARCH INTERESTS AND FUTURE PROJECTS -->
+
+  <section id="research">
+    <h2>Research Interests & Upcoming Projects</h2>
+
+    <p>
+      I am interested in exploring alternative neural network
+      architectures, improving computational efficiency, and
+      understanding how different architectural designs influence
+      model performance.
+    </p>
+
+    <div class="research-card">
+      <h3>1. State Space Models & Mamba</h3>
+      <p class="status">Planned Exploration</p>
+
+      <p>
+        Exploring State Space Models (SSMs) as an alternative
+        approach to sequence modeling, with particular interest
+        in the Mamba architecture.
+      </p>
+
+      <p>
+        Interested in understanding selective state spaces,
+        computational efficiency, long-sequence modeling,
+        and comparisons with traditional Transformer architectures.
+      </p>
+    </div>
+
+
+    <div class="research-card">
+      <h3>2. Efficient Transformers & KV Sharing</h3>
+      <p class="status">Planned Research Project</p>
+
+      <p>
+        Investigating architectural modifications to Transformers
+        that reduce computational and memory requirements,
+        particularly approaches involving key-value sharing.
+      </p>
+
+      <p>
+        The proposed project involves comparing a standard
+        Transformer architecture with an efficient variant
+        on a vision-language task.
+      </p>
+    </div>
+
+
+    <div class="research-card">
+      <h3>3. Vision-Language Learning & Image Captioning</h3>
+      <p class="status">Planned Research Project</p>
+
+      <p>
+        Exploring image captioning using pre-extracted visual
+        feature representations to make experiments feasible
+        with limited computational resources.
+      </p>
+
+      <p>
+        Interested in investigating how different attention
+        mechanisms and sequence modeling architectures
+        influence the quality of generated captions.
+      </p>
+    </div>
+
+
+    <div class="research-card">
+      <h3>4. Industrial Anomaly Detection</h3>
+      <p class="status">Planned Project</p>
+
+      <p>
+        Interested in computer vision approaches for detecting
+        anomalies in industrial images, with a focus on
+        unsupervised and representation-learning-based methods.
+      </p>
+
+      <p>
+        Exploring the MVTec AD dataset as a potential benchmark
+        for experimentation.
+      </p>
+    </div>
+
+  </section>
+
+
+  <!-- CONTACT -->
+
+  <section id="contact">
+    <h2>Contact</h2>
+
+    <p>
+      I am interested in machine learning, deep learning,
+      computer vision, and research-oriented opportunities.
+    </p>
+
+    <p>
+      Email:
+      <a href="mailto:rockingtheworld897@gmail.com">
+        rockingtheworld897@gmail.com
+      </a>
+    </p>
+
+    <p>
+      GitHub:
+      <a href="https://github.com/divyanshunarayan" target="_blank">
+        github.com/divyanshunarayan
+      </a>
+    </p>
+
+  </section>
+
+
+  <footer>
+    <p>© 2026 Divyanshu Narayan. Built with HTML and CSS.</p>
+  </footer>
+
+</body>
+</html>
+
 
   <h2>Contact</h2>
   <p><a href="rockingtheworld897@gmail.com">Email</a> · <a href="https://github.com/divyanshunarayan">GitHub</a></p>
